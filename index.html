@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Nuna's Journey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #181a20;
+            --card-bg: #23262f;
+            --accent: #00ffd0;
+            --text: #f1f1f1;
+            --muted: #a0a0a0;
+            --shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Montserrat', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            background: linear-gradient(135deg, #181a20 0%, #23262f 100%);
+        }
+        header {
+            width: 100%;
+            padding: 2rem 0 1rem 0;
+            text-align: center;
+            background: transparent;
+        }
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--accent);
+            margin: 0;
+            text-shadow: 0 2px 16px #00ffd055;
+        }
+        .subtitle {
+            color: var(--muted);
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+            letter-spacing: 1px;
+        }
+        main {
+            width: 100%;
+            max-width: 700px;
+            margin: 2rem auto;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        .card {
+            background: var(--card-bg);
+            border-radius: 1.5rem;
+            box-shadow: var(--shadow);
+            padding: 2rem;
+            transition: transform 0.2s;
+            position: relative;
+            overflow: hidden;
+        }
+        .card::before {
+            content: "";
+            position: absolute;
+            top: -40px;
+            right: -40px;
+            width: 120px;
+            height: 120px;
+            background: radial-gradient(circle, var(--accent) 0%, transparent 70%);
+            opacity: 0.08;
+            z-index: 0;
+        }
+        .card h2 {
+            color: var(--accent);
+            margin-top: 0;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            z-index: 1;
+            position: relative;
+        }
+        .card p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: var(--text);
+            margin: 0;
+            z-index: 1;
+            position: relative;
+        }
+        .highlight {
+            color: var(--accent);
+            font-weight: 700;
+        }
+        .friends {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .friend {
+            background: #1a1d23;
+            border-radius: 1rem;
+            padding: 1rem 1.5rem;
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 1rem;
+            box-shadow: 0 2px 8px #00ffd022;
+            letter-spacing: 1px;
+        }
+        footer {
+            margin-top: auto;
+            padding: 1.5rem 0;
+            color: var(--muted);
+            font-size: 0.95rem;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+        @media (max-width: 600px) {
+            main {
+                padding: 0 1rem;
+            }
+            .card {
+                padding: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Nuna's Journey</h1>
+        <div class="subtitle">From North Korea to the World: A Story of Escape and Hope</div>
+    </header>
+    <main>
+        <section class="card">
+            <h2>Born in Asia</h2>
+            <p>
+                Nuna was born in the mysterious lands of <span class="highlight">North Korea</span>. Life was never easy for him; he faced hardships and pain from a young age, growing up under the shadow of a strict and abusive father. But Nuna's spirit was unbreakable.
+            </p>
+        </section>
+        <section class="card">
+            <h2>The Escape</h2>
+            <p>
+                Driven by hope and the dream of a better life, Nuna made the bold decision to escape his homeland. His journey was perilous, filled with uncertainty and danger at every turn. Eventually, he found refuge in the <span class="highlight">United Arab Emirates</span>, where he could finally breathe free.
+            </p>
+        </section>
+        <section class="card">
+            <h2>New Beginnings</h2>
+            <p>
+                In the UAE, Nuna met two remarkable friends: <span class="highlight">ahm3d_pr1m3</span> and <span class="highlight">A7md</span>. Together, they helped Nuna build a new family and a new life, far from the shadows of his past.
+            </p>
+            <div class="friends">
+                <div class="friend">ahm3d_pr1m3</div>
+                <div class="friend">A7md</div>
+            </div>
+        </section>
+        <section class="card">
+            <h2>On the Run</h2>
+            <p>
+                Nuna's escape did not go unnoticed. He quickly became the <span class="highlight">most wanted man in Asia</span>. Despite the risks, Nuna remains determined to live free, always one step ahead, and his story continues to inspire those who hear it.
+            </p>
+        </section>
+    </main>
+    <footer>
+        &copy; 2024 Nuna's Journey. Crafted with passion and hope.
+    </footer>
+</body>
+</html>
